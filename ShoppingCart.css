@@ -1,12 +1,22 @@
 .card {
-  background-color: rgb(14, 88, 4);
+  background-color: rgb(104, 57, 3);
   width: 350px;
   height: 450px;
   text-align: center;
+  margin: 1.5rem
 }
 .container {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
   justify-content: space-around;
+}
+.img {
+  width: 250px;
+  height:250px;
+}
+
+.card-header {
+  color: chocolate;
+  font-size: 30px;
 }
