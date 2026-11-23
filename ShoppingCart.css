@@ -1,9 +1,16 @@
+body {
+  background-color: rgb(253, 203, 146);
+}
+
 .card {
   background-color: rgb(104, 57, 3);
   width: 350px;
   height: 450px;
   text-align: center;
-  margin: 1.5rem
+  margin: 1.5rem;
+  font-family: 'Dynapuff';
+  color: chocolate;
+  
 }
 .container {
   display: flex;
