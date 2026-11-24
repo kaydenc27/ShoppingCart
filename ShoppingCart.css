@@ -2,6 +2,21 @@ body {
   background-color: rgb(253, 203, 146);
 }
 
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100vh;
+  color: white;
+  background-image:
+    linear-gradient(rgba(8, 84, 130, 0.8), rgba(4, 70, 115, 0.8)),
+    url("img/shop2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
 .card {
   background-color: rgb(104, 57, 3);
   width: 350px;
@@ -26,4 +41,23 @@ body {
 .card-header {
   color: chocolate;
   font-size: 30px;
+}
+
+.btn {
+  font-family: 'Dynapuff';
+  color: chocolate;
+  background-color: rgb(253, 168, 71);
+}
+
+.Hero {
+  width: 100%;
+  height: 900px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-image: url(dogs.jpg);
+  font-size: 150px;
+  font-family: 'Dynapuff';
+  color: rgb(247, 191, 138);
 }
