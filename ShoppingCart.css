@@ -61,3 +61,8 @@ body {
   font-family: 'Dynapuff';
   color: rgb(247, 191, 138);
 }
+
+.Filters {
+  align-items: center;
+  text-align: center;
+}

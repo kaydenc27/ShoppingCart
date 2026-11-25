@@ -25,7 +25,7 @@ function inject(item) {
   const container = document.querySelector(".container");
   container.insertAdjacentHTML(
     "beforeend",
-    `<div class="card" data-item="${item.name}">
+    `<div class="card" data-item="${item.size}">
         <h2 class="card-header">${item.name}</h2>
         <img class ="img"src="${item.img}" alt="" />
         <p>${item.size}</p>
@@ -47,3 +47,17 @@ buttons.forEach((button) =>
     console.log(event.target.closest(".card").getAttribute("data-item"));
     }),
 );
+
+function filterItems(category){
+    const items = document.querySelectorAll("[data-item]");
+    items.forEach((item) => {
+        if(item.getAttribute("data-item") === category || category === "All"){
+            item.style.display = "block";
+        } else {
+            item.style.display = "none";
+        }
+    })
+};
+
+
+
