@@ -28,6 +28,7 @@ function inject(item) {
     `<div class="card" itemSize="${item.size}">
         <h2 class="card-header">${item.name}</h2>
         <img class ="img"src="${item.img}" alt="" />
+        <h3 class ="cost" itemCost="${item.cost}"></h3>
         <p>${item.size}</p>
         <p>${item.cost}</p>
         <button class="btn">Add to Cart</button>
@@ -44,7 +45,7 @@ animalListings.forEach(inject);
 const buttons = document.querySelectorAll("button");
 buttons.forEach((button) => 
     button.addEventListener("click", function (event) {
-    console.log(event.target.closest(".card").getAttribute("itemSize"));
+    console.log(event.target.closest(".card").getAttribute("itemCost"));
     }),
 );
 
@@ -59,6 +60,52 @@ function filterItems(category){
     })
 };
 
-function shoppingCart(){
-  
-}
+let inCart = [];
+
+
+const buttonss = document.querySelectorAll(".card");
+buttonss.forEach((button) => button.addEventListener("click", function(event){
+    let selectedItem = event.target.closest(".card").getAttribute("itemCost");
+   
+    let addedItem = animalListings.find(item => item.name === selectedItem);
+    inCart.push(addedItem);
+    showCart();
+}),
+);
+const cart = document.querySelector(".cart-items");
+
+
+function showCart(){
+    const Showtotal = document.querySelector(".total");
+
+
+    cart.innerHTML = "";
+    let total = 0;
+
+
+    inCart.forEach((item) => {
+        cart.insertAdjacentHTML(
+            "beforeend",
+            `<div class="cart-item" itemCost="${item.name}">
+            <img src="${item.img}" alt="" />
+            <h3>${item.name}</h3>
+            <p>$${item.cost.toFixed(2)}</p>
+            <button class="btn-remove"> Remove</button>
+        </div>`,
+        );
+        total += item.cost;        
+    });
+    Showtotal.textContent = `Total: $${total.toFixed(2)}`;
+
+
+    const Remove = document.querySelectorAll(".btn-remove");
+    Remove.forEach((button) => button.addEventListener("click", function(event){
+        let removeItem = event.target.closest(".cart-item").getAttribute("itemCost");
+        inCart = inCart.filter(item => item.name !== removeItem);
+        showCart();
+}),
+);
+};
+
+
+
