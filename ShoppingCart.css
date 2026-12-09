@@ -75,3 +75,18 @@ body {
   font-family: 'Dynapuff';
   color: chocolate;
 }
+
+.ShoppingCart {
+  font-size: 50px;
+  font-family: 'Dynapuff';
+  color: chocolate;
+  align-items: center;
+  text-align: center;
+}
+
+.cart-items {
+  font-size: 15px;
+  font-family: 'Dynapuff';
+  color: chocolate;
+
+}

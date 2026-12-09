@@ -4,32 +4,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <link rel="stylesheet" href="ShoppingCart.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <div>
-      <h1 class = "Hero">Dog Store</h1>
+      <h1 class="Hero">Dog Store</h1>
     </div>
-    <div class = "Filters">
+    <div class="Filters">
       <button onclick="filterItems('All')">All</button>
       <button onclick="filterItems('Small')">Small</button>
       <button onclick="filterItems('Medium')">Medium</button>
       <button onclick="filterItems('Large')">Large</button>
     </div>
     <div class="container">
-      <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-      <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap" rel="stylesheet">
-      <!--  <div class="card">
+      <!-- <div class="card">
         <h2 class="card-header"></h2>
         <img src="" alt="" />
         <p></p>
       </div> -->
     </div>
-    <div class = "cart">
+    <div class="ShoppingCart">
       <h2>Cart</h2>
-      <div class = "cart-items">
-        
-      </div>
+      <div class="cart-items"></div>
+      <p class="total">Total: $0.00</p>
     </div>
     <script src="ShoppingCart.js"></script>
   </body>
